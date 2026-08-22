@@ -1,0 +1,16 @@
+torch>=2.0
+transformers==4.46.3
+scanpy>=1.10
+anndata
+leidenalg
+igraph
+scikit-learn
+pandas
+numpy
+scipy
+matplotlib
+huggingface_hub
+datasets
+peft
+loompy
+optuna
